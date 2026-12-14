@@ -18,6 +18,16 @@ The analysis was completed in BigQuery SQL and visualized in a one-page Tableau 
 https://github.com/user-attachments/assets/5332d5d9-293e-4579-b491-97f99ad17e64
 
 
+## Table of Contents
+
+- [Overview](#overview)
+- [How I approached it](#how-i-approached-it)
+- [Methodology](#methodology)
+- [Key findings](#key-findings)
+- [Business implications & what I would test next](#business-implications--what-i-would-test-next)
+- [Tools and skills](#tools-and-skills)
+- [Limitations](#limitations)
+- [Repository contents](#repository-contents)
 
 ## How I approached it
 
