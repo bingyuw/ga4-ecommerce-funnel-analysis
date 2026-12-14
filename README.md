@@ -12,7 +12,7 @@ The analysis was completed in BigQuery SQL and visualized in a one-page Tableau 
 
 **Interactive dashboard:** [E-Commerce Analytics Dashboard on Tableau Public](https://public.tableau.com/views/E-CommerceAnalyticsDashboard_17960936660570/E-CommerceAnalyticsDashboard)
 
-**Video walkthrough:** 5-minute dashboard tour below
+**Video walkthrough:** 6-minute dashboard tour below
 
 
 https://github.com/user-attachments/assets/5332d5d9-293e-4579-b491-97f99ad17e64
