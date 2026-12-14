@@ -1,0 +1,16 @@
+device_category,step_order,funnel_step,user_count,step_conversion_pct
+desktop,1,page_view,156694,100.0
+mobile,1,page_view,107032,100.0
+tablet,1,page_view,6066,100.0
+mobile,2,view_item,23878,22.31
+desktop,2,view_item,35247,22.49
+tablet,2,view_item,1378,22.72
+tablet,3,add_to_cart,230,16.69
+desktop,3,add_to_cart,6187,17.55
+mobile,3,add_to_cart,4257,17.83
+tablet,4,begin_checkout,84,36.52
+desktop,4,begin_checkout,2289,37.0
+mobile,4,begin_checkout,1598,37.54
+desktop,5,purchase,1254,54.78
+tablet,5,purchase,47,55.95
+mobile,5,purchase,901,56.38

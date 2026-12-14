@@ -1,0 +1,6 @@
+step_order,funnel_step,user_count,step_conversion_pct
+1,page_view,269792,100.0
+2,view_item,60503,22.43
+3,add_to_cart,10674,17.64
+4,begin_checkout,3971,37.2
+5,purchase,2202,55.45

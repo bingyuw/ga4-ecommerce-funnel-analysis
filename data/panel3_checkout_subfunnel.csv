@@ -1,0 +1,5 @@
+step_order,sub_funnel_step,session_count,step_conversion_pct
+1,begin_checkout,11106,100.0
+2,add_shipping_info,4242,38.2
+3,add_payment_info,2221,52.36
+4,purchase,1490,67.09
